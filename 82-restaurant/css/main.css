@@ -19,6 +19,10 @@ h1 {
     letter-spacing: 0.040em;
     border: 1px solid rgba(47, 46, 47, 0.59);
 }
+p {
+    font-family: 'Montserrat', Arial, sans-serif !important;
+}
+
 .navactive{
    border-bottom: 1px solid #96E16B;
 }
@@ -142,7 +146,9 @@ h1, h2, p, span, a {
     margin: 0;
     padding: 0;
 }
-
+.sub_footer p {
+    color:#ccc;
+}
 .limit {
     max-width: 1200px;
     width: 100%;
@@ -263,6 +269,7 @@ INTRO CONTAINER
     color: white;
     border-bottom: 8px solid #fff;
 }
+
 
 .beer.background_content{
     background: url('../images/beer.jpg') no-repeat center center; 
